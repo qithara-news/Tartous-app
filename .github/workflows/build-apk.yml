@@ -91,7 +91,7 @@ jobs:
           </manifest>
           EOF
 
-          URL_P1="https://wertw1794-arch.github"
+          URL_P1="https://qithara-news.github"
           URL_P2=".io/Tartous-app/"
           cat << EOF > app/app/src/main/java/sy/technobyte/tartouspharma/MainActivity.java
           package sy.technobyte.tartouspharma;
@@ -115,7 +115,7 @@ jobs:
                   webView.setWebViewClient(new WebViewClient() {
                       @Override
                       public boolean shouldOverrideUrlLoading(WebView view, String url) {
-                          if (!url.contains("wertw1794-arch")) {
+                          if (!url.contains("qithara-news")) {
                               try {
                                   startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
                               } catch (Exception e) {}
